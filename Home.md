@@ -1,7 +1,7 @@
  
  ![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=02D9F7FF&size=35&center=true&vCenter=true&width=1000&lines=¡Hola!;Como+esta+Que+tenerte+Acá;¡Gracias+por+estar+aqui!)
 
- <!-------------------------------------------------------------------------------------------------------------------------------------------->
+ <!-------------------------------`* ```------------------------------------------------------------------------------------------------------------->
 # ¡Bienvenido!
 Soy un estudiante entusiasta de Informática en busca de oportunidades para crecimiento profesional y aprendizaje. Apasionado por la resolución de problemas y la programación, he adquirido habilidades sólidas en el desarrollo de software y el análisis de datos a lo largo de mi educación. Mi enfoque curioso y orientado a resultados me impulsa a explorar nuevas tecnologías y afrontar desafíos de manera proactiva.
 
